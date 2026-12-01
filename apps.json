@@ -1,8 +1,8 @@
 [
  {
-  "id": "leonida_radio",
+  "id": "radio_leonida",
   "packageName": "org.example.project.leonidaradio",
-  "name": "Leonida Radio",
+  "name": "Radio Leonida",
   "tagline": "La banda sonora de la carretera",
   "iconUrl": "https://raw.githubusercontent.com/omegaone545/Gta6Radio/refs/heads/main/icono_leonida_radio.png",
   "category": "Herramientas",
