@@ -1,5 +1,15 @@
 [
  {
+  "id": "leonida_radio",
+  "packageName": "org.example.project.leonidaradio",
+  "name": "Leonida Radio",
+  "tagline": "La banda sonora de la carretera",
+  "iconUrl": "https://raw.githubusercontent.com/omegaone545/Gta6Radio/refs/heads/main/icono_leonida_radio.png",
+  "category": "Herramientas",
+  "isFeatured": true,
+  "detailsUrl": "https://raw.githubusercontent.com/omegaone545/Gta6Radio/refs/heads/main/radio.json"
+},
+ {
   "id": "komodo_browser",
   "packageName": "org.example.project.komodo",
   "name": "Komodo",
